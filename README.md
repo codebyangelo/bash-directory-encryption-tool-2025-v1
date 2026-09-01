@@ -1,5 +1,7 @@
 # bash-directory-encryption-tool-2025-v1
 
+[![CI: Python Test](https://github.com/codebyangelo/bash-directory-encryption-tool-2025-v1/actions/workflows/test.yml/badge.svg)](https://github.com/codebyangelo/bash-directory-encryption-tool-2025-v1/actions/workflows/test.yml)
+
 A robust Bash shell script designed to automate the secure archival, encryption, and management of a user-specified directory. It uses industry-standard tools to create a password-protected, encrypted archive, serving as a reliable method for securing data at rest.
 
 ## ✨ Features
